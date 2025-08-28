@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: #D2D2D2;
+            background-image:
+            repeating-linear-gradient(
+                to right, transparent 0 100px,
+                #25283b22 100px 101px
+            ),
+            repeating-linear-gradient(
+                to bottom, transparent 0 100px,
+                #25283b22 100px 101px
+            );
+        }
+        
+        body::before {
+    content: '';
+    position: fixed;           
+    top: 0;
+    left: 0;
+    width: 100%;               
+    height: 100%;              
+    background-image: url(lionel-messi-jersey-3840x2160-17432.jpg);
+    background-size: cover;    
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: -1;               
+}
+
+        
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="banner">
+        <div class="slider" style="--quantity: 10">
+            <div class="item" style="--position: 1"><img src="1.jpeg" alt=""></div>
+            <div class="item" style="--position: 2"><img src="2.jpeg" alt=""></div>
+            <div class="item" style="--position: 3"><img src="3.jpeg" alt=""></div>
+            <div class="item" style="--position: 4"><img src="4.jpeg" alt=""></div>
+            <div class="item" style="--position: 5"><img src="5.jpeg" alt=""></div>
+            <div class="item" style="--position: 6"><img src="6.jpg" alt=""></div>
+            <div class="item" style="--position: 7"><img src="7.jpg" alt=""></div>
+            <div class="item" style="--position: 8"><img src="8.jpg" alt=""></div>
+            <div class="item" style="--position: 9"><img src="9.jpeg" alt=""></div>
+            <div class="item" style="--position: 10"><img src="10.jpeg" alt=""></div>
+        </div>
+        <div class="content">
+            <h1 data-content="G.O.A.T">
+                 G.O.A.T
+            </h1>
+            
+            <div class="model"></div>
+        </div>
+    </div>
+    
+</body>
+</html>
